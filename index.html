@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Joyería AVORA. Piezas que acompañan tu esencia. Explora nuestro catálogo y compra por WhatsApp.">
+  <title>AVORA | Joyería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header" id="inicio">
+  <a class="brand" href="#inicio" aria-label="AVORA inicio"><img src="assets/avora-logo.svg" alt="AVORA Joyería"></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="#catalogo">Catálogo</a><a href="#nosotros">Nuestra esencia</a><a href="#contacto">Contacto</a>
+    <a class="nav-cta" href="#" data-whatsapp-general>Hablar por WhatsApp ↗</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">JOYERÍA · DETALLES CON INTENCIÓN</span>
+    <h1>La belleza está<br><em>en los detalles.</em></h1>
+    <p>Piezas que iluminan tu estilo y acompañan cada momento. Descubre una selección creada para expresar quién eres.</p>
+    <div class="hero-actions"><a class="button button-dark" href="#catalogo">Explorar catálogo <span>↗</span></a><a class="button button-light" href="#" data-whatsapp-general>Comprar por WhatsApp</a></div>
+    <div class="hero-note"><span class="gold-line"></span> Elegancia para todos los días</div>
+  </div>
+  <div class="hero-art" role="img" aria-label="Composición editorial de joyería dorada">
+    <div class="hero-glow"></div><div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+    <div class="hero-orbit">A</div><div class="hero-caption">AVORA <small>JOYERÍA</small></div>
+    <span class="spark spark-a">✦</span><span class="spark spark-b">✧</span>
+  </div>
+  <div class="hero-index">01 <span>/</span> 02</div>
+</section>
+
+<section class="trust-strip"><span>✦ DISEÑO ATEMPORAL</span><span>PIEZAS PARA CADA ESTILO</span><span>ATENCIÓN PERSONALIZADA</span></section>
+
+<section class="catalog section" id="catalogo">
+  <div class="section-heading">
+    <div><span class="eyebrow">DESCUBRE AVORA</span><h2>Elige tu <em>brillo.</em></h2></div>
+    <p>Encuentra esa pieza especial. Explora por material, categoría o referencia.</p>
+  </div>
+  <div class="catalog-controls">
+    <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar por nombre o referencia..." aria-label="Buscar productos"></label>
+    <select id="materialFilter" aria-label="Filtrar por material"><option value="">Todos los materiales</option><option value="Oro laminado">Oro laminado</option><option value="Plata 925">Plata 925</option></select>
+    <select id="categoryFilter" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option></select>
+  </div>
+  <div class="material-tabs" role="tablist" aria-label="Material">
+    <button class="material-tab active" data-material="">Todos <span id="totalCount">12</span></button>
+    <button class="material-tab" data-material="Oro laminado">Oro laminado</button>
+    <button class="material-tab" data-material="Plata 925">Plata 925 <small>Próximamente</small></button>
+  </div>
+  <div class="catalog-status" id="catalogStatus">Selección de oro laminado · Precios al detal</div>
+  <div class="product-grid" id="productGrid" aria-live="polite"></div>
+  <div class="empty-state" id="emptyState" hidden>No encontramos productos con esos filtros. Prueba otra búsqueda.</div>
+  <p class="catalog-footnote">Los precios publicados corresponden al precio de venta al detal del catálogo recibido. Disponibilidad y detalles se confirman por WhatsApp.</p>
+</section>
+
+<section class="story section" id="nosotros">
+  <div class="story-art"><img src="assets/avora-logo.svg" alt="AVORA Joyería"><span>Una firma, infinitas formas de brillar.</span></div>
+  <div class="story-copy"><span class="eyebrow">NUESTRA ESENCIA</span><h2>Un detalle puede<br><em>decirlo todo.</em></h2>
+    <p>AVORA nace de la idea de que la joyería es una forma personal de expresión. Creemos en los detalles que acompañan, en la belleza sin excesos y en piezas que se sienten tan propias como tu estilo.</p>
+    <p>Queremos ayudarte a encontrar ese diseño que conecte contigo. Escríbenos y recibe atención cercana para elegir tu próxima pieza.</p>
+    <a href="#contacto" class="text-link">Conoce más sobre AVORA <span>↗</span></a>
+  </div>
+</section>
+
+<section class="contact section" id="contacto">
+  <div><span class="eyebrow">ESTAMOS PARA TI</span><h2>Tu próxima pieza<br><em>te está esperando.</em></h2><p>¿Tienes una pregunta o quieres confirmar disponibilidad? Conversemos.</p></div>
+  <a class="button button-dark" href="#" data-whatsapp-general>Escríbenos por WhatsApp ↗</a>
+</section>
+</main>
+
+<footer class="footer">
+  <a href="#inicio"><img src="assets/avora-logo.svg" alt="AVORA Joyería"></a>
+  <p>La belleza está en los detalles.</p>
+  <div><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+  <small>© <span id="year"></span> AVORA JOYERÍA · Todos los derechos reservados.</small>
+</footer>
+
+<a class="floating-whatsapp" href="#" data-whatsapp-general aria-label="Contactar por WhatsApp"><span>◔</span><b>WhatsApp</b></a>
+<button id="backToTop" class="back-top" aria-label="Volver al inicio">↑</button>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">×</button>
+  <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">‹</button>
+  <img id="lightboxImage" src="" alt="">
+  <button class="lightbox-next" id="lightboxNext" aria-label="Siguiente">›</button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+<script src="script.js"></script>
+</body></html>
